@@ -23,13 +23,13 @@ Bill Right is a privacy-first web application that helps both **uninsured / self
 
 ## Two Supported Patient Paths
 
-### Path A — Uninsured / Self-Pay (No Surprises Act PPDR)
+### Path A: Uninsured / Self-Pay (No Surprises Act PPDR)
 1. **Intake & Local OCR**: Upload a photo of an itemized bill, enter line items manually, or click **Try Sample ER Bill** (`$4,685` vs. `$1,200` GFE).
 2. **CMS Cash Benchmark Audit**: Strips all PII and compares CPT/HCPCS codes against curated CMS Hospital Price Transparency and 2026 Medicare Fee Schedule benchmarks. Flags duplicates, NCCI unbundling, steep markups, potential E/M upcoding, and ground-ambulance exclusions (with state-level protection prompts).
 3. **GFE $400+ Eligibility & Statutory Packet**: Checks the $400 Good Faith Estimate variance rule, lets you mark items as Listed vs. Not Listed on GFE (`$0` expected target), validates 45 CFR § 149.620 statutory requirements, and generates either an **NSA PPDR Dispute Packet PDF** or an **Itemized Bill Audit & Self-Pay Adjustment Request PDF**.
 4. **120-Day Deadline Tracker & Checklist**: Calculates exact cutoff dates and tracks the 5 PPDR filing steps.
 
-### Path B — Insured (Bill vs. EOB Cross-Check & Appeals)
+### Path B: Insured (Bill vs. EOB Cross-Check & Appeals)
 1. **Intake & Local OCR**: Upload your itemized provider bill + optional Explanation of Benefits (EOB) + optional plan details (PPO/HMO/HDHP/EPO/POS, deductible status, coinsurance %, network, emergency/in-network facility flag), or click **Try Sample Bill + EOB**.
 2. **100% Local Bill vs. EOB Audit (7 Error Categories)**:
    - Provider billed more than EOB patient responsibility (`bill_exceeds_eob`)
