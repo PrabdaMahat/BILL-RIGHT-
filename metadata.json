@@ -1,0 +1,6 @@
+{
+  "name": "Bill Right",
+  "description": "Local-first medical bill decoder, CMS price overcharge flagger, and federal No Surprises Act ($400 GFE) dispute packet generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
