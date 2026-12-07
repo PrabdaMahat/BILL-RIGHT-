@@ -1,4 +1,4 @@
-# Bill Right — Privacy-First Medical Bill Decoder & Dispute Helper
+# Bill Right: A Privacy-First Medical Bill Decoder & Dispute Helper
 
 Bill Right is a privacy-first web application that helps both **uninsured / self-pay patients (Path A)** and **insured patients (Path B)** decode medical bills into plain English, spot billing errors and overcharges, generate formal dispute or appeal PDFs locally in the browser, and track federal statutory deadlines.
 
